@@ -14,6 +14,14 @@ filters:
   - custom-callouts
   - include-code-files
 callout-appearance: simple
+pagetitle: "Scalable self-paced e‑learning for code with automated feedback"
+date: 2024-10-23
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "WOMBAT 2024"
+  event-place: "Melbourne, Australia"
+slides-hub:
+  slug: wombat2024
 ---
 
 ```{r}
