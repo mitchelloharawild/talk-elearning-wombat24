@@ -21,7 +21,8 @@ citation:
   event-title: "WOMBAT 2024"
   event-place: "Melbourne, Australia"
 image: preview.jpg
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: wombat2024
   video: https://www.youtube.com/watch?v=Y9p6XwAI5Zw
 ---
