@@ -22,6 +22,7 @@ citation:
   event-place: "Melbourne, Australia"
 slides-hub:
   slug: wombat2024
+  video: https://www.youtube.com/watch?v=Y9p6XwAI5Zw
 ---
 
 ```{r}
